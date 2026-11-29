@@ -12,7 +12,7 @@ other-links:
     href: "TP_Clustering.pdf"
 
 params:
-  correction: false
+  correction: true
 ---
 
 ```{r}
@@ -545,7 +545,6 @@ Dans cet exercice, nous allons :
 3. Comparer cette approche non supervisée avec une quantification uniforme par réduction de profondeur binaire.
 4. Analyser l'impact visuel et la distorsion colorimétrique.
 
----
 
 ### Chargement et préparation de l'image
 
