@@ -23,4 +23,8 @@ Imports:
     ggdendro,
     patchwork,
     dbscan,
-    ggforce
+    ggforce,
+    ggcorrplot,
+    jpeg,
+    cluster,
+    gridExtra
